@@ -13,7 +13,7 @@ A free, source-linked companion for Irish home EV drivers. It helps organize cha
 
 No paid APIs, account system, analytics, ads, affiliate code or payment processing. The app's session records are stored in the user's browser local storage. Prices and equipment limits are entered by the user. Nothing is sent to a server.
 
-GitHub Pages is the intended free static host; public website publication is still pending. Opening the files from the repository previews the source, not a fully hosted app.
+Cloudflare Pages is the intended free static host for a future public release, using static assets only. GitHub's Pages policy says the service is not intended for online businesses or SaaS, so it is not the planned home if the project later earns money. No website is live yet.
 
 ## Safety and scope
 
